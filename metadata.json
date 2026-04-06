@@ -1,0 +1,5 @@
+{
+  "name": "English Mastery",
+  "description": "An interactive English learning app for practicing listening, speaking, and writing using AI.",
+  "requestFramePermissions": ["microphone"]
+}
